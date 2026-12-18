@@ -1,0 +1,130 @@
+{
+  "poojabhujbal12@gmail.com": [
+    {
+      "id": "d3ebe9e2-36e0-4ba9-adfb-faf2ed2abf89",
+      "title": "\u092e\u0941\u091d\u0947 \u0938\u093f\u0930\u0926\u0930\u094d\u0926 \u0939\u0948",
+      "messages": [
+        {
+          "role": "user",
+          "content": "\u092e\u0941\u091d\u0947 \u0938\u093f\u0930\u0926\u0930\u094d\u0926 \u0939\u0948"
+        },
+        {
+          "role": "assistant",
+          "content": "{\n  \"language\": \"\u0939\u093f\u0902\u0926\u0940\",\n  \"symptom_summary\": \"\u0938\u093f\u0930\u0926\u0930\u094d\u0926\",\n  \"possible_causes\": [\"\u0924\u0928\u093e\u0935\", \"\u092d\u094b\u091c\u0928 \u0915\u0940 \u0938\u092e\u0938\u094d\u092f\u093e\"],\n  \"self_care_suggestions\": [\"\u092a\u093e\u0928\u0940 \u092a\u0940\u0928\u093e\",\n                         \"\u0906\u0930\u093e\u092e \u0915\u0930\u0928\u093e\",\n                         \"\u0917\u0930\u094d\u092e \u092f\u093e \u0920\u0902\u0921\u093e \u0938\u094d\u0928\u093e\u0928 \u0932\u0947\u0928\u093e\"],\n  \"warning_signs\": [\"\u092c\u0941\u0916\u093e\u0930\",\n                   \"\u0924\u094d\u0935\u091a\u093e \u092a\u0930 \u091a\u0915\u0924\u094d\u0924\u0947\"],\n  \"seek_medical_attention\": \"\u0921\u0949\u0915\u094d\u091f\u0930 \u0915\u0940 \u0938\u0932\u093e\u0939 \u0932\u0947\u0902\",\n  \"emergency_level\": \"low\",\n  \"disclaimer\": \"\u0938\u093f\u0930\u0926\u0930\u094d\u0926 \u0906\u092e\u0924\u094c\u0930 \u092a\u0930 \u0939\u0932\u094d\u0915\u093e \u0939\u094b\u0924\u093e \u0939\u0948, \u0932\u0947\u0915\u093f\u0928 \u092f\u0926\u093f \u092f\u0939 \u0917\u0902\u092d\u0940\u0930 \u0939\u094b \u091c\u093e\u0924\u093e \u0939\u0948 \u092f\u093e \u0906\u092a\u0915\u0947 \u0938\u093e\u0925 \u0905\u0928\u094d\u092f \u0932\u0915\u094d\u0937\u0923 \u0906\u0924\u0947 \u0939\u0948\u0902, \u0924\u094b \u0924\u0941\u0930\u0902\u0924 \u0921\u0949\u0915\u094d\u091f\u0930 \u0915\u0940 \u0938\u0932\u093e\u0939 \u0932\u0947\u0902.\"\n}"
+        },
+        {
+          "role": "user",
+          "content": "\u0932\u0915\u094d\u0937\u0923\u0947:\n\n\u0909\u0932\u091f\u0940 \u0939\u094b\u0923\u0947\n\n\u091c\u0941\u0932\u093e\u092c\n\n\u092a\u094b\u091f\u0926\u0941\u0916\u0940\n\n\u092e\u0933\u092e\u0933\n\n\u0924\u093e\u092a,"
+        },
+        {
+          "role": "assistant",
+          "content": "{\n  \"language\": \"\u092e\u0930\u093e\u0920\u0940\",\n  \"symptom_summary\": \"\u0935\u093e\u0908\u091f \u0932\u0915\u094d\u0937\u0923\u0947\",\n  \"possible_causes\": [\"\u092d\u094b\u091c\u0928 \u0915\u0940 \u0938\u092e\u0938\u094d\u092f\u093e\",\n                     \"\u0935\u093e\u092f\u0930\u0932 \u0938\u0902\u0915\u094d\u0930\u092e\u0923\",\n                     \"\u092a\u093e\u091a\u0928 \u0924\u0902\u0924\u094d\u0930\u093e\u0924 \u0938\u092e\u0938\u094d\u092f\u093e\"],\n  \"self_care_suggestions\": [\"\u092a\u093e\u0928\u0940 \u092a\u0940\u0928\u0947\",\n                          \"\u0906\u0930\u093e\u092e \u0915\u0930\u0923\u0947\",\n                          \"\u0917\u0930\u094d\u092e \u092f\u093e \u0920\u0902\u0921\u093e \u0938\u094d\u0928\u093e\u0928 \u0932\u0947\u0928\u0947\",\n                          \"\u0926\u0942\u0927 \u092a\u0940\u0928\u0947\"],\n  \"warning_signs\": [\"\u092c\u0941\u0916\u093e\u0930\",\n                   \"\u0924\u094d\u0935\u091a\u093e \u092a\u0930 \u091a\u0915\u0924\u094d\u0924\u0947\",\n                   \"\u0909\u0932\u091f\u0940 \u0939\u094b\u0923\u094d\u092f\u093e\u091a\u0940 \u0906\u0935\u0943\u0924\u094d\u0924\u0940\"],\n  \"seek_medical_attention\": \"\u0921\u0949\u0915\u094d\u091f\u0930 \u0915\u0940 \u0938\u0932\u093e\u0939 \u0932\u0947\u0902\",\n  \"emergency_level\": \"high\",\n  \"disclaimer\": \"\u092f\u0926\u093f \u0906\u092a \u0909\u0932\u091f\u0940 \u0939\u094b \u0930\u0939\u0940 \u0906\u0939\u0947\u0924, \u091c\u0941\u0932\u093e\u092c \u0906\u0939\u0947\u0924, \u092a\u094b\u091f\u0926\u0941\u0916\u0940 \u0906\u0939\u0947\u0924, \u092e\u0933\u092e\u0933 \u0906\u0939\u0947\u0924 \u0906\u0923\u093f \u0924\u093e\u092a \u0906\u0939\u0947, \u0924\u0930 \u0924\u094d\u092f\u093e\u0932\u093e \u0924\u0941\u0930\u0941\u0902\u0917\u092a\u0923\u0947 \u0938\u093e\u092e\u0940\u0932 \u0915\u0930\u0942\u0928 \u0921\u0949\u0915\u094d\u091f\u0930 \u0915\u0940 \u0938\u0932\u093e\u0939 \u0932\u0947\u0902.\"\n}",
+          "parsed": {
+            "language": "\u092e\u0930\u093e\u0920\u0940",
+            "symptom_summary": "\u0935\u093e\u0908\u091f \u0932\u0915\u094d\u0937\u0923\u0947",
+            "possible_causes": [
+              "\u092d\u094b\u091c\u0928 \u0915\u0940 \u0938\u092e\u0938\u094d\u092f\u093e",
+              "\u0935\u093e\u092f\u0930\u0932 \u0938\u0902\u0915\u094d\u0930\u092e\u0923",
+              "\u092a\u093e\u091a\u0928 \u0924\u0902\u0924\u094d\u0930\u093e\u0924 \u0938\u092e\u0938\u094d\u092f\u093e"
+            ],
+            "self_care_suggestions": [
+              "\u092a\u093e\u0928\u0940 \u092a\u0940\u0928\u0947",
+              "\u0906\u0930\u093e\u092e \u0915\u0930\u0923\u0947",
+              "\u0917\u0930\u094d\u092e \u092f\u093e \u0920\u0902\u0921\u093e \u0938\u094d\u0928\u093e\u0928 \u0932\u0947\u0928\u0947",
+              "\u0926\u0942\u0927 \u092a\u0940\u0928\u0947"
+            ],
+            "warning_signs": [
+              "\u092c\u0941\u0916\u093e\u0930",
+              "\u0924\u094d\u0935\u091a\u093e \u092a\u0930 \u091a\u0915\u0924\u094d\u0924\u0947",
+              "\u0909\u0932\u091f\u0940 \u0939\u094b\u0923\u094d\u092f\u093e\u091a\u0940 \u0906\u0935\u0943\u0924\u094d\u0924\u0940"
+            ],
+            "seek_medical_attention": "\u0921\u0949\u0915\u094d\u091f\u0930 \u0915\u0940 \u0938\u0932\u093e\u0939 \u0932\u0947\u0902",
+            "emergency_level": "high",
+            "disclaimer": "\u092f\u0926\u093f \u0906\u092a \u0909\u0932\u091f\u0940 \u0939\u094b \u0930\u0939\u0940 \u0906\u0939\u0947\u0924, \u091c\u0941\u0932\u093e\u092c \u0906\u0939\u0947\u0924, \u092a\u094b\u091f\u0926\u0941\u0916\u0940 \u0906\u0939\u0947\u0924, \u092e\u0933\u092e\u0933 \u0906\u0939\u0947\u0924 \u0906\u0923\u093f \u0924\u093e\u092a \u0906\u0939\u0947, \u0924\u0930 \u0924\u094d\u092f\u093e\u0932\u093e \u0924\u0941\u0930\u0941\u0902\u0917\u092a\u0923\u0947 \u0938\u093e\u092e\u0940\u0932 \u0915\u0930\u0942\u0928 \u0921\u0949\u0915\u094d\u091f\u0930 \u0915\u0940 \u0938\u0932\u093e\u0939 \u0932\u0947\u0902."
+          }
+        }
+      ],
+      "created_at": "2026-03-04T03:24:23.638760",
+      "updated_at": "2026-03-04T03:26:29.943722"
+    },
+    {
+      "id": "3eb9f4cf-bde4-4931-b25c-a53f9be2d22f",
+      "title": "\u092e\u0941\u091d\u0947 \u0938\u093f\u0930\u0926\u0930\u094d\u0926 \u0939\u0948",
+      "messages": [
+        {
+          "role": "user",
+          "content": "\u092e\u0941\u091d\u0947 \u0938\u093f\u0930\u0926\u0930\u094d\u0926 \u0939\u0948"
+        },
+        {
+          "role": "assistant",
+          "content": "{\n  \"language\": \"\u0939\u093f\u0902\u0926\u0940\",\n  \"symptom_summary\": \"\u0938\u093f\u0930\u0926\u0930\u094d\u0926\",\n  \"possible_causes\": [\"\u0924\u0928\u093e\u0935\", \"\u0927\u0941\u0902\u0927\u0932\u0940 \u0926\u0943\u0937\u094d\u091f\u093f\"],\n  \"self_care_suggestions\": [\"\u0906\u0930\u093e\u092e \u0915\u0930\u0947\u0902, \u0917\u0930\u094d\u092e \u092a\u093e\u0928\u0940 \u0938\u0947 \u0938\u094d\u0928\u093e\u0928 \u0915\u0930\u0947\u0902\"],\n  \"warning_signs\": [\"\u092c\u0941\u0916\u093e\u0930\", \"\u0938\u093f\u0930 \u0915\u093e \u0926\u0930\u094d\u0926 \u092c\u0922\u093c \u091c\u093e\u0924\u093e \u0939\u0948\"],\n  \"seek_medical_attention\": \"\u0921\u0949\u0915\u094d\u091f\u0930 \u0938\u0947 \u092a\u0930\u093e\u092e\u0930\u094d\u0936 \u0932\u0947\u0902\",\n  \"emergency_level\": \"\u092e\u0927\u094d\u092f\u092e\",\n  \"disclaimer\": \"\u0915\u0943\u092a\u092f\u093e \u0921\u0949\u0915\u094d\u091f\u0930 \u0938\u0947 \u092a\u0930\u093e\u092e\u0930\u094d\u0936 \u0932\u0947\u0902 \u0914\u0930 \u0905\u092a\u0928\u0940 \u0938\u094d\u0925\u093f\u0924\u093f \u0915\u093e \u0906\u0915\u0932\u0928 \u0915\u0930\u0947\u0902\"\n}",
+          "parsed": {
+            "language": "\u0939\u093f\u0902\u0926\u0940",
+            "symptom_summary": "\u0938\u093f\u0930\u0926\u0930\u094d\u0926",
+            "possible_causes": [
+              "\u0924\u0928\u093e\u0935",
+              "\u0927\u0941\u0902\u0927\u0932\u0940 \u0926\u0943\u0937\u094d\u091f\u093f"
+            ],
+            "self_care_suggestions": [
+              "\u0906\u0930\u093e\u092e \u0915\u0930\u0947\u0902, \u0917\u0930\u094d\u092e \u092a\u093e\u0928\u0940 \u0938\u0947 \u0938\u094d\u0928\u093e\u0928 \u0915\u0930\u0947\u0902"
+            ],
+            "warning_signs": [
+              "\u092c\u0941\u0916\u093e\u0930",
+              "\u0938\u093f\u0930 \u0915\u093e \u0926\u0930\u094d\u0926 \u092c\u0922\u093c \u091c\u093e\u0924\u093e \u0939\u0948"
+            ],
+            "seek_medical_attention": "\u0921\u0949\u0915\u094d\u091f\u0930 \u0938\u0947 \u092a\u0930\u093e\u092e\u0930\u094d\u0936 \u0932\u0947\u0902",
+            "emergency_level": "\u092e\u0927\u094d\u092f\u092e",
+            "disclaimer": "\u0915\u0943\u092a\u092f\u093e \u0921\u0949\u0915\u094d\u091f\u0930 \u0938\u0947 \u092a\u0930\u093e\u092e\u0930\u094d\u0936 \u0932\u0947\u0902 \u0914\u0930 \u0905\u092a\u0928\u0940 \u0938\u094d\u0925\u093f\u0924\u093f \u0915\u093e \u0906\u0915\u0932\u0928 \u0915\u0930\u0947\u0902"
+          }
+        }
+      ],
+      "created_at": "2026-03-04T03:23:41.897606",
+      "updated_at": "2026-03-04T03:23:41.897724"
+    },
+    {
+      "id": "b97b7c03-0f8b-4f0e-a40a-5e018a4634b3",
+      "title": "i have cough and fewer",
+      "messages": [
+        {
+          "role": "user",
+          "content": "i have cough and fewer"
+        },
+        {
+          "role": "assistant",
+          "content": "{\"language\":\"English\",\"symptom_summary\":\"You are experiencing a cough and fever.\",\"possible_causes\":[\"Common cold\",\"Pneumonia\",\"Flu\"],\"self_care_suggestions\":[\"Stay hydrated by drinking plenty of fluids\",\"Rest well to help your body recover\",\"Use a humidifier to relieve congestion\"],\"warning_signs\":[\"Fever above 102\u00b0F (39\u00b0C)\"],\"seek_medical_attention\":\"If your symptoms worsen or persist, consult a doctor.\",\"emergency_level\":\"low\",\"disclaimer\":\"It's essential to see a doctor if you experience difficulty breathing or severe chest pain.\"}"
+        },
+        {
+          "role": "user",
+          "content": "I have fever, vomiting, headache."
+        },
+        {
+          "role": "assistant",
+          "content": "{\"language\":\"English\",\"symptom_summary\":\"You are experiencing fever, vomiting, and headache.\",\"possible_causes\":[\"Common cold\",\"Mononucleosis\",\"Food poisoning\"],\"self_care_suggestions\":[\"Stay hydrated by drinking plenty of fluids\",\"Rest well to help your body recover\",\"Avoid heavy lifting or strenuous activities\"],\"warning_signs\":[\"Severe headache or stiff neck\",\"Vomiting that lasts more than 2 days\"],\"seek_medical_attention\":\"If your symptoms worsen or persist, consult a doctor.\",\"emergency_level\":\"low\",\"disclaimer\":\"It's essential to seek medical attention if you experience difficulty breathing or severe chest pain.\"}",
+          "parsed": {
+            "language": "English",
+            "symptom_summary": "You are experiencing fever, vomiting, and headache.",
+            "possible_causes": [
+              "Common cold",
+              "Mononucleosis",
+              "Food poisoning"
+            ],
+            "self_care_suggestions": [
+              "Stay hydrated by drinking plenty of fluids",
+              "Rest well to help your body recover",
+              "Avoid heavy lifting or strenuous activities"
+            ],
+            "warning_signs": [
+              "Severe headache or stiff neck",
+              "Vomiting that lasts more than 2 days"
+            ],
+            "seek_medical_attention": "If your symptoms worsen or persist, consult a doctor.",
+            "emergency_level": "low",
+            "disclaimer": "It's essential to seek medical attention if you experience difficulty breathing or severe chest pain."
+          }
+        }
+      ],
+      "created_at": "2026-03-02T07:58:33.461450",
+      "updated_at": "2026-03-02T08:02:20.469429"
+    }
+  ]
+}
